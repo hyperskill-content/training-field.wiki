@@ -1,3 +1,5 @@
+Welcome to a tutorial on working with Unity projects on Hyperskill!
+
 ### ! Testing on **MacOS is not supported** yet !
 
 # Table of contents
